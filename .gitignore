@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+!.env.example
+submission_checks/
+api/acc.db
+deployment_bundle/
+presentation/ACC_Reality_Check.pdf

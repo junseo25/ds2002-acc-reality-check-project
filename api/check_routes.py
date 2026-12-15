@@ -14,6 +14,10 @@ calls = [
     ("/games", {"date": "2026-12-14"}, 200),
     ("/matchup", {"a": "Virginia", "b": "Pittsburgh"}, 200),
     ("/leaders", {"stat": "points"}, 200),
+    ("/leaders", {"stat": "rebounds"}, 200),
+    ("/leaders", {"stat": "assists"}, 200),
+    ("/leaders", {"stat": "steals"}, 200),
+    ("/leaders", {"stat": "blocks"}, 200),
     ("/teams/UnknownTeam", {}, 404),
     ("/leaders", {"stat": "wins"}, 400),
     ("/games", {"date": "2026-02-30"}, 400),
@@ -24,6 +28,10 @@ for path, params, expected in calls:
     response = requests.get(API_URL + path, params=params, timeout=30)
     print(path, response.status_code)
     assert response.status_code == expected, (path, response.status_code, response.text[:200])
+    if path == "/leaders" and expected == 200:
+        players = response.json()["players"]
+        averages = [row["total"] / row["games_played"] for row in players]
+        assert averages == sorted(averages, reverse=True)
     results.append({"path": path, "params": params, "status": response.status_code})
 
 teams = requests.get(API_URL + "/teams", timeout=30)

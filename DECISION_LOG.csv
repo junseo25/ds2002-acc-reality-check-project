@@ -1,0 +1,10 @@
+decision,affected_rows,unit,reason
+Keep completed games and one row per game ID,0,duplicate event records skipped,A game may appear in more than one scoreboard response
+Convert UTC start times to America/New_York,130,games whose calendar date changed,Use the Eastern game date and retain the UTC start time
+Use explicit name mappings alongside automatic matching,26,team rows using the manual dictionary,Keep source name choices visible and match all 18 ACC schools
+Retain the unrated opponent with a missing rating,1,ACC team-game rows,Report Adams State separately and exclude it from the Barthag average
+Estimate possessions with the assignment formula,410,team-game rows,Use FGA minus OREB plus turnovers plus 0.475 times FTA and average both sides
+Keep source-backed scoring without an athlete in team_scoring,1,scoring plays,Preserve two official team points without inventing a player
+Start rolling charts after a full five-game window,72,partial-window rows omitted from the full-window comparison,Compare windows of the same size
+Keep the genuine dates of saved ratings snapshots,730,team-snapshot rows,Two saved snapshots support a limited Q6 test without backdating ratings
+Use only ratings dated before each Q6 game,15,eligible games checked,Later ratings already reflect the results being tested

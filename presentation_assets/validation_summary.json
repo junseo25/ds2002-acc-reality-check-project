@@ -1,0 +1,24 @@
+{
+  "notebook_code_cells_passed": 64,
+  "local_api_checks_passed": 69,
+  "table_counts": {
+    "teams": 167,
+    "team_crosswalk": 333,
+    "ratings": 730,
+    "games": 205,
+    "team_games": 410,
+    "player_games": 4463,
+    "team_scoring": 1
+  },
+  "ratings_snapshot_dates": [
+    "2026-12-10",
+    "2026-12-15"
+  ],
+  "games_through": "2026-12-14",
+  "published_chart_endpoint": "https://junseo25.pythonanywhere.com/teams",
+  "independent_chart_confirmed": false,
+  "reflection_team_review_confirmed": false,
+  "presentation_video_linked": false,
+  "slides_checked": 18,
+  "database_sha256": "8646caae65b923525a688e648821d79ee1fa9480217a1a0eb58059e2bddc27ca"
+}

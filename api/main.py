@@ -213,7 +213,7 @@ for stat in ["points", "rebounds", "assists", "steals", "blocks"]:
         JOIN teams t ON t.espn_id = pg.team_id
         WHERE t.is_acc = 1
         GROUP BY pg.team_id, pg.player_id, t.espn_name
-        ORDER BY per_game DESC, total DESC, player, pg.player_id
+        ORDER BY AVG(pg.""" + stat + """) DESC, total DESC, player, pg.player_id
     """
 
 

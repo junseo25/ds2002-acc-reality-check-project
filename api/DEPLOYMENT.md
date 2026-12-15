@@ -4,7 +4,7 @@ Source the professor's [December 2 API studio](https://github.com/jasontpv/DS200
 
 ## Prepare the files
 
-Upload api/main.py, api/requirements.txt, and the root acc.db together into /home/junseo25/my_fastapi. Keep a copy of any existing main.py before replacing it. Confirm that acc.db is not empty. The current root database is 696320 bytes.
+Upload api/main.py, api/requirements.txt, and the root acc.db together into /home/junseo25/my_fastapi. Keep a copy of any existing main.py before replacing it. Confirm that acc.db is not empty and that its size agrees with the root database from the same final run.
 
 main.py normally reads acc.db beside the file. Its parent-folder fallback lets the same code read the repository's root database during local development. ACC_DB_PATH can select a different copy explicitly. Deploy the same database that passed the notebook checks.
 
