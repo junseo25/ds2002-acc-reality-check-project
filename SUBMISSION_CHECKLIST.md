@@ -12,12 +12,13 @@ The deadline is December 18, 2026 at 11.59 pm Eastern. One teammate submits for 
 - [x] Verify the published API against the current database and save the notebook run.
 - [x] Add the API workflow, API chart, reflection slide, and speaker notes to the deck.
 - [x] Schedule genuine snapshot downloads for December 16 through 18 at 9 am Eastern on Jun Seo's device.
+- [x] Complete the compatibility check in a fresh Colab runtime with all 64 code cells passing and no Drive mount.
 - [ ] Have a different teammate run the final notebook in a fresh Colab session.
 
 ## Team actions
 
-- [ ] Confirm who wrote the API.
-- [ ] Have a teammate who did not write the API make the published API chart and record their name.
+- [x] Assign Jun Seo as the API owner and Michael as the independent Chart 4 author.
+- [ ] Have Michael make and verify Chart 4 from the published API and confirm his independent run.
 - [ ] Have every member contribute to and review the five reflection paragraphs.
 - [ ] Record the presentation with every member speaking and a live API call.
 - [ ] Keep the video at eight minutes or less and test its sharing in a private browser window.

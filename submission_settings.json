@@ -4,8 +4,10 @@
   "api_url": "https://junseo25.pythonanywhere.com",
   "slides_url": "https://docs.google.com/presentation/d/1Ga4czd_tMq_k9Utqxk5HVh6vjwF99_xNVPlCoLT9D2w/edit",
   "video_url": "",
-  "api_authors": [],
-  "chart_4_author": "",
+  "api_authors": [
+    "Jun Seo Lee"
+  ],
+  "chart_4_author": "Michael Tague",
   "chart_4_independent_run_confirmed": false,
   "reflection_reviewed_by": [],
   "colab_clean_run_confirmed_by": ""

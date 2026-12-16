@@ -9,7 +9,8 @@ We compare ACC men's basketball records with Torvik ratings, opponent strength, 
 | Mark Chernov | Ratings CSV and name crosswalk |
 | Jun Seo Lee | ESPN extraction and box scores |
 | Michael Tague | SQLite schema and queries |
-| Everyone | API and PythonAnywhere |
+| Jun Seo Lee | API and PythonAnywhere |
+| Michael Tague | Independent published API chart, assigned and awaiting completion |
 
 ## Start here
 
@@ -107,7 +108,7 @@ Charts 1 through 3 come from the Q1, Q2, and Q3 SQL results. Chart 4 calls /team
 
 Presentation video is still to be recorded. Add its shared link to video_url in submission_settings.json and here before submission. The recording must run eight minutes or less, include every member speaking, and show a live API call.
 
-The independent Chart 4 run, review of all five reflection paragraphs, and a fresh Colab run by another teammate still need confirmation. Fill in the real names and confirmations in submission_settings.json after those actions happen. The notebook reports these items as pending until then.
+Jun Seo owns the API, and Michael is assigned to make and verify Chart 4 from the published API. Michael's independent chart run, review of all five reflection paragraphs, and a fresh Colab run by another teammate still need confirmation. All 64 code cells have passed our compatibility check in a fresh Colab runtime without mounting Drive. This check does not replace the independent teammate run. Fill in the real names and confirmations in submission_settings.json after those actions happen. The notebook reports these items as pending until then.
 
 ## Reflection and class sources
 
