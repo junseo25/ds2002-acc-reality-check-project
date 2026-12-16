@@ -26,7 +26,7 @@ We converted UTC start times to America/New_York before assigning dates. That ch
 
 One scoring assertion failed because the player totals were two points below a team's official score. The play-by-play explicitly recorded a team scoring play without an athlete. We kept that one play in a separate team_scoring table. We could then reconcile the score without assigning points to an invented player.
 
-## Michael explains SQLite and Question 1
+## Jun explains SQLite and Question 1
 
 Our seven SQLite tables keep teams, source names, dated ratings, games, team-game rows, player-game rows, and unassigned scoring. Primary keys and INSERT OR REPLACE make the load repeatable. Loading twice leaves the counts unchanged, and the scoring checks pass.
 
@@ -38,13 +38,13 @@ Louisville had the highest average opponent Barthag at 0.7249 across eleven rate
 
 For close games, Notre Dame and SMU each had three close wins out of ten wins, so thirty percent of their wins were decided by five points or fewer. They played thirteen and twelve games respectively. Comparing the first and latest complete five-game windows, Syracuse's average margin increased by 6.8 points across its ten games. Clemson's decreased by 17.2 across eleven games. Those margins are unadjusted, so a change in opponents could contribute to the trend.
 
-## Michael presents Questions 4 and 5
+## Michael presents Questions 4 through 6
 
 Georgia Tech had the fastest raw pace at 74.71 estimated possessions per game across twelve games. NC State led raw offense at 125.30 points per one hundred possessions over eleven games. Miami had the lowest raw defensive value at 88.89 across twelve games. In the adjusted ratings, NC State led offense at 123.48 and Duke had the lowest defense at 90.43. Lower defensive efficiency is better.
 
 Question 5 uses each leading scorer's total points divided by the team's official total. Florida State's Sebastian Rancik scored 234 of 982 team points across eleven games. His 23.83 percent share was the largest. Syracuse had the smallest leading-scorer share at 14.04 percent. These are shares of total scoring, rather than an average of game-by-game percentages.
 
-## Jun presents Question 6 and demonstrates the API
+## Mark demonstrates the API
 
 For Question 6, the latest saved rating must be dated before the game. Our first snapshot is December 10, so the current test includes fifteen games from December 11 through December 14. The favorite won eleven, giving 73.33 percent accuracy. Every prediction uses December 10. December 15 cannot be used to predict these games because its ratings already reflect their outcomes.
 
@@ -52,13 +52,13 @@ Open the live /docs page and call /teams/Virginia. Show its record and five late
 
 Our API reads the same acc.db and makes no outside source requests. Chart 4 calls /teams with requests and charts the returned adjusted margins. Before recording, the teammate who made the independent chart run should explain that call and confirm their role in submission_settings.json.
 
-## Close with one limitation each
+## Michael closes with Limitations
 
-Mark can note that an unmatched school would affect the ratings joins, which is why all eighteen ACC matches are asserted.
+1. Unmatched school would affect the ratings joins, which is why all eighteen ACC matches are asserted.
 
-Michael can note that raw game margins and current ratings answer different questions and should be interpreted with their game counts.
+2. Raw game margins and current ratings answer different questions and should be interpreted with their game counts.
 
-Jun can note that the two snapshots cover only a short prediction test. A longer evaluation needs genuine snapshots saved earlier in the season.
+3. The two snapshots cover only a short prediction test. A longer evaluation needs genuine snapshots saved earlier in the season.
 
 ## Before uploading the recording
 
